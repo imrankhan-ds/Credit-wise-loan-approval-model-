@@ -10,7 +10,7 @@ An end-to-end Machine Learning project that predicts loan approval outcomes base
 
 ## 📌 Project Overview
 
-CreditWise is a Machine Learning-based loan approval prediction application developed to analyse applicant information and predict whether a loan application is likely to be Approved or Rejected.
+CreditWise is a Machine Learning-based loan approval prediction application developed to analyse applicant information and predict whether a loan application is likely to be **Approved or Rejected**.
 
 The project combines data analysis, classification algorithms, model evaluation, and an interactive Streamlit interface to demonstrate an end-to-end Machine Learning workflow.
 
@@ -53,9 +53,9 @@ The dataset contains applicant information across the following categories.
 - Employment Status
 - Employer Category
 
-**Target Variable: Loan_Approved**
-- 1 – Approved
-- 0 – Rejected
+**Target Variable: `Loan_Approved`**
+- `1` – Approved
+- `0` – Rejected
 
 ## 🛠️ Technologies & Tools
 
@@ -98,6 +98,8 @@ Three classification algorithms were implemented and evaluated:
 
 ## 📈 Model Performance
 
+The models were evaluated using Accuracy, Precision, Recall, and F1-Score.
+
 | Algorithm | Accuracy | Precision | Recall | F1-Score |
 |---|---:|---:|---:|---:|
 | Logistic Regression | 86.50% | 78.33% | 77.05% | 77.69% |
@@ -127,24 +129,18 @@ The project includes an interactive web application developed using Streamlit.
 - Approval and rejection probability display.
 - User-friendly interface.
 
-### Live Application
+### 🚀 Live Application
 
 [Launch CreditWise Loan System](https://creditwise-system-2026.streamlit.app/)
-
-### Application Preview
-
-![CreditWise Dashboard](screenshots/creditwise-dashboard.png)
 
 ## 📂 Project Structure
 
 ```text
 Credit-wise-loan-approval-model-/
 │
-├── main.py
-├── creditwise_model.pkl
-├── requirements.txt
-├── README.md
-├── loan_approval_data.csv
 ├── Credit_wise_loan_system.ipynb
-└── screenshots/
-    └── creditwise-dashboard.png
+├── readme.md
+├── creditwise_model.pkl
+├── loan_approval_data.csv
+├── main.py
+└── requirements.txt
