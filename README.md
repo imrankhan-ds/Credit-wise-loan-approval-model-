@@ -1,5 +1,10 @@
 # CreditWise Loan System – Loan Approval Prediction
 
+
+## 🚀 Live Demo
+
+[Click here to use CreditWise](https://creditwise-system-2026.streamlit.app/)
+
 ## 📌 Project Overview
 
 CreditWise Loan System is a Machine Learning-based project that predicts whether a loan application should be Approved or Rejected based on applicants' personal, financial, and credit-related information.
